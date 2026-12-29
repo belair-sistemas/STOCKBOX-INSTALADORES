@@ -1,7 +1,7 @@
 # StockBox: baixar o aplicativo
 
-- **Windows:** [baixar o instalador (.exe)](https://github.com/belair-sistemas/stockbox-instaladores/releases/download/v2.0.9/StockBox_Setup_2.0.9.exe)
-- **Android:** [baixar o APK (.apk)](https://github.com/belair-sistemas/stockbox-instaladores/releases/download/v2.0.9/StockBox_2.0.9.apk)
+- **Windows:** [baixar o instalador (.exe)](https://github.com/belair-sistemas/stockbox-instaladores/releases/download/v2.0.10/StockBox_Setup_2.0.10.exe)
+- **Android:** [baixar o APK (.apk)](https://github.com/belair-sistemas/stockbox-instaladores/releases/download/v2.0.10/StockBox_2.0.10.apk)
 
 No celular, o Android pede permissão para instalar aplicativos baixados pelo navegador.
 
